@@ -1,0 +1,41 @@
+# 只保留 frontend/、backend/、AGENTS.md、README.md
+# 忽略根目录其他所有文件
+/*
+!/frontend/
+!/backend/
+!/AGENTS.md
+!/README.md
+
+# --- Python ---
+.env
+.venv/
+backend/.env
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/config.json
+
+# --- 后端数据文件 ---
+backend/sessions/*.json
+backend/sessions/archive/*.json
+backend/storage/memory_index/*
+!backend/storage/memory_index/.gitkeep
+backend/storage/knowledge/*
+!backend/storage/knowledge/.gitkeep
+
+# --- 前端 ---
+frontend/.next/
+frontend/node_modules/
+frontend/.npm-cache/
+
+# --- IDE / 系统 ---
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
